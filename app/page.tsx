@@ -1,6 +1,6 @@
 "use client";
 
-import { SignInButton, SignedIn, SignedOut } from "@clerk/nextjs";
+import { SignInButton, Show } from "@clerk/nextjs";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { motion } from "framer-motion";
@@ -20,15 +20,13 @@ export default function Home() {
             Meet Luna
           </motion.h1>
           <p className="max-w-[600px] text-lg text-gray-300 md:text-xl xl:text-2xl">
-            And just get things done
+            Your academic research assistant that gets things done
             <br />
-            <span className="text-gray-400 text-sm">
-              Powered by IBM WxTools & Claude
-            </span>
+            <span className="text-gray-400 text-sm">Powered by Claude</span>
           </p>
         </header>
 
-        <SignedIn>
+        <Show when="signed-in">
           <Link href="/dashboard">
             <button className="group relative inline-flex items-center justify-center px-8 py-3.5 text-base font-medium text-white bg-gradient-to-r from-red-900 to-red-100 rounded-full hover:from-red-100 hover:to-red-900 transition-all duration-200 shadow-lg hover:shadow-xl hover:-translate-y-0.5">
               Get Started
@@ -36,9 +34,9 @@ export default function Home() {
               <p className="absolute inset-0 rounded-full bg-gradient-to-r from-gray-900/20 to-gray-800/20 blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></p>
             </button>
           </Link>
-        </SignedIn>
+        </Show>
 
-        <SignedOut>
+        <Show when="signed-out">
           <SignInButton
             mode="modal"
             fallbackRedirectUrl="/dashboard"
@@ -50,7 +48,7 @@ export default function Home() {
               <p className="absolute inset-0 rounded-full bg-gradient-to-r from-gray-900/20 to-gray-800/20 blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></p>
             </button>
           </SignInButton>
-        </SignedOut>
+        </Show>
       </section>
     </main>
   );
