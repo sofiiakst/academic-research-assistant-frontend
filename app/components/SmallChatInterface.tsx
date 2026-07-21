@@ -13,6 +13,7 @@ import { useQuery } from "convex/react";
 interface PdfChatPanelProps {
   chatId: Id<"chats">;
   pdfUrl: string | null;
+  initialMessages: [];
 }
 
 function processStream(

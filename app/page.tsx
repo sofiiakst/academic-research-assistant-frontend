@@ -22,7 +22,7 @@ export default function Home() {
           <p className="max-w-[600px] text-lg text-gray-300 md:text-xl xl:text-2xl">
             Your academic research assistant that gets things done
             <br />
-            <span className="text-gray-400 text-sm">Powered by Claude</span>
+            <span className="text-gray-400 text-sm">Powered by OpenAI</span>
           </p>
         </header>
 

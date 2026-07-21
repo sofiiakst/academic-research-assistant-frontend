@@ -45,12 +45,18 @@ function DropZone({
         Drag & drop or click to upload PDFs
       </p>
 
-      <p className="text-neutral-300 text-sm max-w-lg leading-relaxed">
-        Upload up to 10 PDF files that are all relevant to each other for your
-        academic research. Luna will generate a report extracting claims,
-        compare viewpoints and extract debates between authors based on exact
-        quotes, summarise content to conclusions and search for more relevant
-        content on trusted sources.
+      <p className="text-neutral-300 text-md max-w-lg leading-relaxed">
+        Upload up to 10 PDF files{" "}
+        <span className="font-bold text-red-300">
+          that are all relevant to each other
+        </span>{" "}
+        for your academic research. Luna will generate a report to help you
+        understand and point out the main points of your papers and search for
+        more relevant content on trusted sources.
+        <br />
+        <span className="font-bold text-red-300">
+          The process will take a couple of minutes
+        </span>
       </p>
     </div>
   );

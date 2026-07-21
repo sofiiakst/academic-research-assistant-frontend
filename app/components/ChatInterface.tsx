@@ -404,7 +404,7 @@ function ChatInterface({ chatId, initialMessages }: ChatInterfaceProps) {
     <DndContext sensors={sensors}>
       <main className="flex flex-col h-[calc(100vh-theme(spacing.14))] bg-black">
         <section className="flex-1 overflow-y-auto">
-          <div className="max-w-3xl mx-auto px-4 py-6 space-y-4">
+          <div className="max-w-8xl mx-auto  px-4 py-6 space-y-4">
             {reportStatus === "generating" ? (
               <CreatingReportBanner currentTool={currentTool} />
             ) : (
