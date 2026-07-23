@@ -115,7 +115,7 @@ const markdownComponents: Components = {
 
   li: ({ children }) => <li className="text-[18px] leading-7">{children}</li>,
   strong: ({ children }) => (
-    <strong className="font-bold text-gray-950">{children}</strong>
+    <strong className="font-bold text-red-100">{children}</strong>
   ),
 };
 
