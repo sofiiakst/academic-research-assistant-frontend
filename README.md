@@ -30,3 +30,5 @@ Tech Stack
 - OpenAI
 - Tailwind
 - Clerk
+
+- ![General Diagram](/diagram-white-bg.png)
