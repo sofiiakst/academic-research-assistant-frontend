@@ -31,4 +31,4 @@ Tech Stack
 - Tailwind
 - Clerk
 
-- ![General Diagram](/diagram-white-bg.png)
+- ![General Diagram](./diagram-white-bg%20.png)
