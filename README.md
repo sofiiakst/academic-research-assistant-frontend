@@ -32,3 +32,4 @@ Tech Stack
 - Clerk
 
 - ![General Diagram](./diagram-white-bg%20.png)
+- https://github.com/user-attachments/assets/a8240e36-4edb-4b66-b7f2-070eab548eee
