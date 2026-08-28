@@ -8,7 +8,11 @@ structured research reports. The application also includes an interactive chatbo
 # How the app helps the student writing a thesis
 After the multipdf analysis is done these are the important sections that will be generated (saving the student hundreds of hours of work, reading and trying to understand the material in depth while extracting the debates themselves):
 
-Overview -> Key claims by paper -> Debates that arise between authors/papers -> External sources -> Conclusion
+- Overview
+- Key claims by paper
+- Debates that arise between authors/papers
+- External sources
+- Conclusion
 
 Live Demo:
 https://academic-research-assistant-frontend.onrender.com
