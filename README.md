@@ -6,13 +6,14 @@ A full-stack AI-powered research assistant that analyses multiple academic PDFs,
 finds supporting and conflicting evidence from external sources, and generates
 structured research reports. The application also includes an interactive chatbot that allows users to view a PDF alongside a chat interface and ask questions about its contents in real time.
 # How the app helps the student writing a thesis
-After the multipdf analysis is done these are the important sections that will be generated (saving the student hundreds of hours of work, reading and trying to understand the material in depth while extracting the debates themselves):
+After the multipdf analysis is done these are the important sections that will be generated (saving the student hours of work, reading and trying to understand the material in depth while extracting key insights and searching for open problems themselves):
 
-- Overview
+- Overview providing connections between papers if they exist
 - Key claims by paper
-- Debates that arise between authors/papers
-- External sources
-- Conclusion
+- Gaps and open problems per paper , stated by the authors or implied 
+- Explaining how the papers relate to each other, by one paper addressing or solving an open problem of another (if true in the provided papers)
+- Finding more external sources of information (arxiv or pubmed) for the student, based on the open problems that none of the provided papers have solved.
+- A conclusion summarizing the key insights , most important problems, and suggested directions for further research
 
 Live Demo:
 https://academic-research-assistant-frontend.onrender.com
