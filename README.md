@@ -16,7 +16,7 @@ After the multipdf analysis is done these are the important sections that will b
 - A conclusion summarizing the key insights , most important problems, and suggested directions for further research
 
 Live Demo:
-https://academic-research-assistant-frontend.onrender.com
+https://academic-research-assistant-fronten.vercel.app
 
 Architecture:
 Clerk → Frontend → FastAPI → LangGraph → OpenAI → Convex
