@@ -42,4 +42,4 @@ Tech Stack
 
 - ![General Diagram](./diagram-white-bg%20.png)
 - https://github.com/user-attachments/assets/a8240e36-4edb-4b66-b7f2-070eab548eee
--https://github.com/user-attachments/assets/117e8211-8b15-45dd-992e-546f80e2209c
+- https://github.com/user-attachments/assets/117e8211-8b15-45dd-992e-546f80e2209c
